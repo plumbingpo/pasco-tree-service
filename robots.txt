@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pascotreeservice.com/sitemap.xml
